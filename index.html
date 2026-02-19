@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscripción al Curso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Formulario de Inscripción al Curso</h1>
+
+    <form id="formularioInscripcion">
+
+        <div class="grupo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" required minlength="3">
+            <span class="error" id="errorNombre"></span>
+        </div>
+
+        <div class="grupo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" required>
+            <span class="error" id="errorCorreo"></span>
+        </div>
+
+        <div class="grupo">
+            <label for="edad">Edad</label>
+            <input type="number" id="edad" min="16" max="99" required>
+            <span class="error" id="errorEdad"></span>
+        </div>
+
+        <div class="grupo">
+            <label for="fecha">Fecha de inicio deseada</label>
+            <input type="date" id="fecha" required>
+            <span class="error" id="errorFecha"></span>
+        </div>
+
+        <div class="grupo">
+            <label>Género</label>
+            <label><input type="radio" name="genero" value="hombre" id="generoH"> Hombre</label>
+            <label><input type="radio" name="genero" value="mujer" id="generoM"> Mujer</label>
+            <label><input type="radio" name="genero" value="otro" id="generoO"> Otro</label>
+            <span class="error" id="errorGenero"></span>
+        </div>
+
+        <div class="grupo">
+            <label for="actividad">Curso</label>
+            <select id="actividad" required>
+                <option value="">Selecciona un curso</option>
+                <option value="html">Curso de HTML</option>
+                <option value="css">Curso de CSS</option>
+                <option value="javascript">Curso de JavaScript</option>
+            </select>
+            <span class="error" id="errorActividad"></span>
+        </div>
+
+        <div class="grupo">
+            <label for="comentarios">Comentarios</label>
+            <textarea id="comentarios" rows="3"></textarea>
+        </div>
+
+        <div class="grupo check">
+            <label>
+                <input type="checkbox" id="condiciones">
+                Acepto las condiciones del curso
+            </label>
+            <span class="error" id="errorCondiciones"></span>
+        </div>
+
+        <button type="submit">Inscribirme</button>
+
+        <p id="mensajes"></p>
+    </form>
+
+    <h2>Lista de Inscripciones</h2>
+    <ul id="listaInscripciones"></ul>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

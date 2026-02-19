@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    background: white;
+    padding: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.grupo {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    margin-bottom: 4px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 7px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005fa3;
+}
+
+.error {
+    color: red;
+    font-size: 0.85em;
+}
+
+.input-error {
+    border-color: red;
+    background: #ffecec;
+}
+
+.input-ok {
+    border-color: green;
+    background: #eaffea;
+}
+
+#mensajes {
+    text-align: center;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.mensaje-ok {
+    color: green;
+}
+
+.mensaje-error {
+    color: red;
+}
+
+#listaInscripciones {
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 0;
+    list-style: none;
+}
+
+#listaInscripciones li {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 8px;
+    margin-bottom: 6px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#listaInscripciones button {
+    background: red;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
